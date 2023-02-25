@@ -5,10 +5,15 @@ public class Main{
         "The path less traveled", "Country", "BZEE Music", "Rhythm Divine");
 
         PlaySongs playsong = new PlaySongs();
-        System.out.println("Now playing the song");
+        
         playsong.playSong(mbox.getSongID(), mbox.getPremiumSong(), 2);
 
-        
+        MusicBox musicBox = new MusicBox("A789B23", 'N', "Raindrops", "Misty",
+                "The path less traveled", "Country", "BZEE Music", "Rhythm Divine");
+
+        playsong.playSong(musicBox.getSongID(), musicBox.getPremiumSong(), 1);
+
+
         // --- TODO
 
         /* Repeat the above code to create another object  
